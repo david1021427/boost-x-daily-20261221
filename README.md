@@ -1,5 +1,9 @@
 # Boost X Daily Entry
 
+[![make.fun bounty](https://make.fun/badge/boost-x-daily-20261221-2000.svg)](https://make.fun/bounty/boost-x-daily-20261221-2000?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261221-2000)
+[![rank](https://make.fun/badge/boost-x-daily-20261221-2000/david1021427/boost-x-daily-20261221/rank.svg)](https://make.fun/bounty/boost-x-daily-20261221-2000/leaderboard)
+[![reward](https://make.fun/badge/boost-x-daily-20261221-2000/david1021427/boost-x-daily-20261221/reward.svg)](https://make.fun/bounty/boost-x-daily-20261221-2000)
+
 Entry repository for the make.fun Boost X Daily bounty
 (`boost-x-daily-20261221-2000`).
 
